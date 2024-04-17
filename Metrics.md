@@ -8,12 +8,15 @@ The narrowest hallway is technically the bridge, which is measured at 24 metrics
 ![image](https://github.com/xc-a11y/single-boots/assets/90341337/44d2998a-89c6-4982-b03c-6b8f65d4403c)
 
 The average path is about 27 metrics.
+
 ![image](https://github.com/xc-a11y/single-boots/assets/90341337/043ff6bf-6436-4265-8989-08f829752367)
 
 The average doorway is about 12 metrics.
+
 ![image](https://github.com/xc-a11y/single-boots/assets/90341337/0bd9dd82-4534-47e0-9d87-897067540864)
 
 The basic room is about 128 metrics. 
+
 ![image](https://github.com/xc-a11y/single-boots/assets/90341337/0be2802e-be4b-4400-9314-49da9f8cd3c7)
 
 The average jump height for the level is planned to be 8 metrics high, and 64 metrics forward. (you don't jump that much in the level.)
@@ -30,6 +33,18 @@ The bigger rooms are about 868 metrics length wise.
 
 ![image](https://github.com/xc-a11y/single-boots/assets/90341337/3cf2f776-f7e0-4d64-909c-df573039dedd)
 
+
+
+
+Enemies I decided to use:
+
+Monster_Army - Good for average guy to fight, not too hard, and good as an introduction enemy. Planning on adding him to the first 2 rooms you go into. Smaller rooms with few covers.
+
+Monster_Dog - Good for more tougher fights when the user knows how the controls work. Very Fast. Planning on adding one or two in two separate rooms. Good to use sparingly.
+
+Monster_Ogre or Monster_Ogre_Marksman - Good for very tough boss fight. Good to have a room with plenty of cover to dodge attacks. Acts more of a secret challenge so planning on adding him to the secret route/room.
+
+Monster_Boss - Good difficult boss, however he will only be at the end of the room. Most likely will scrap him, unless I have a good room design for him.
 
 
 
