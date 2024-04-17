@@ -2,7 +2,8 @@ Draft V1
 
 ![image](https://github.com/xc-a11y/single-boots/assets/90341337/1f712991-4b86-4da3-8928-867397ed916d)
 
-Keep in mind this map is in early development, and is being presented for feedback, so measurements will be changed in the future.
+DISCLAIMER: Keep in mind this map is in early development, and is being presented for feedback, so measurements will be changed in the future.
+Also sorry if some of this information is not what is being looked for. I would like tips on how to do it right, or to improve upon.
 
 
 
