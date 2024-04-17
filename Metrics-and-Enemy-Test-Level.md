@@ -34,5 +34,21 @@ The bigger rooms are about 868 metrics length wise.
 ![image](https://github.com/xc-a11y/single-boots/assets/90341337/3cf2f776-f7e0-4d64-909c-df573039dedd)
 
 
+I tested enemies via a room like this. (About the average sized room, with 2 sides with different sized covers.)
+
+![image](https://github.com/xc-a11y/single-boots/assets/90341337/beabe970-fff0-4c1e-b0b0-809133e239d1)
+
+![image](https://github.com/xc-a11y/single-boots/assets/90341337/5f7cee05-bae1-490d-b744-a17dc137d21c)
+
+
+Enemies I decided to use:
+
+Monster_Army - Good for average guy to fight, not too hard, and good as an introduction enemy. Planning on adding him to the first 2 rooms you go into. Smaller rooms with few covers.
+
+Monster_Dog - Good for more tougher fights when the user knows how the controls work. Very Fast. Planning on adding one or two in two separate rooms. Good to use sparingly.
+
+Monster_Ogre or Monster_Ogre_Marksman - Good for very tough boss fight. Good to have a room with plenty of cover to dodge attacks. Acts more of a secret challenge so planning on adding him to the secret route/room.
+
+Monster_Boss - Good difficult boss, however he will only be at the end of the room. Most likely will scrap him, unless I have a good room design for him.
 
 
