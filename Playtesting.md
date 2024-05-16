@@ -15,3 +15,18 @@ Did it fit the theme? Was it confusing? What would they liked to be changed? Was
 These were questions I asked, and overall, I believe I got some interesting feedback. I also think I got a pretty respectable score from the changes I made last time.
 
 [Single Boots Playtesting 1.xlsx](https://github.com/xc-a11y/single-boots/files/15326175/Single.Boots.Playtesting.1.xlsx)
+
+
+## Key takeaways
+
+My key takeaways here are that the map is definitely on the right track to be great, however it needs to curve around players more.
+
+I think the best analogy I heard is from a Minecraft video on escape rooms that players sort of act like rivers and streams. If you want a player to do a certain task, or go a certain direction you need to force the player to do so by removing opportunities for unwanted exploration. It is the main reason why playtesting is a thing so that the designer can build up guardrails to guide the player to the intended goal.
+
+That being said, onto my ideas of what should be done.
+
+## Iteration ideas
+
+Considering players were having some trouble with some puzzles, I have some ideas with making some of them more clearer by having it be more obvious without having it be too easy. Most likely I would have the puzzles be punishable by having maybe more enemies pop out, or causing some other negative effect to the player. Making it more likely that the player would stop and think about what to do than just jumping in head first without thinking.
+
+I also need to make the level longer, so I think two ideas could work. That being add in more rooms, but considering I don't have that much time to rework the entire level. I think the better option is backtracking. Forcing the player to go back and forth around the map, which for now seems like it is working. Though there is still a desire for more of the level from minority group of the playtesters.
